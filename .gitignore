@@ -6,6 +6,3 @@ __pycache__/
 *.py[cod]
 *$py.class
 
-# Project specific
-# Excluded as per user request (incl. in submission text box instead)
-README.md
